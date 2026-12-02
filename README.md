@@ -5,7 +5,7 @@ menampilkan dua tombol besar, LAMPU dan KIPAS. Sentuh tombolnya, relay yang
 sesuai menyala atau mati, dan status di layar langsung berubah. Tidak perlu
 lagi bangun dari sofa untuk menyalakan atau mematikan alat rumah.
 
-Video: link menyusul setelah upload
+Video: https://www.youtube.com/shorts/VzJeVPmeSDY
 
 ## Yang dibutuhkan
 
